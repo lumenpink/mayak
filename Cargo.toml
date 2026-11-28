@@ -1,6 +1,6 @@
 [package]
 name = "mayak"
-version = "0.1.0-dev.39+20261120.cd97546"
+version = "0.1.0-dev.40+20261124.7ace05f"
 edition = "2021"
 authors = ["Lumen Pink <hi@lumen.pink>"]
 description = "Mayak (mk) — Micro static HTTP server in pure Rust (Gosplan Radio & Static Broadcasting)"
